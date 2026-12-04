@@ -9,7 +9,7 @@ It contains:
 - scripts that rebuild every figure and table of the paper.
 
 ## Data (not redistributed)
-Download into `02_Data/raw/`, unchanged:
+Download into `02_Data/raw/` (created on first run, or create it yourself), unchanged:
 1. Phase 1 wearables: https://storage.googleapis.com/gbsc-gcp-project-ipop_public/COVID-19/COVID-19-Wearables.zip
 2. Phase 2 wearables: https://storage.googleapis.com/gbsc-gcp-project-ipop_public/COVID-19-Phase2/COVID-19-Phase2-Wearables.zip
 3. Phase 1 labels, Supplementary Data 1 of Mishra et al. 2020 (doi 10.1038/s41551-020-00640-6): `41551_2020_640_MOESM3_ESM.xlsx`
@@ -38,7 +38,7 @@ Long steps are resumable: run them again until they report nothing remaining.
 | 13 | `verify_headline.py` | independent re-computation of headline numbers |
 | 14 | `make_tables.py`, `make_figures.py` | paper tables (`04_Results/tables/`) and figures (`04_Results/figures/`) |
 
-Shared modules: `baseline_cusum.py`, `baseline_nightsignal.py`, `evaluate.py`, `pdt.py`.
+Shared modules: `baseline_cusum.py`, `baseline_nightsignal.py`, `evaluate.py`, `pdt.py`, `paths.py` (creates the data and result folders).
 
 `04_Results/tables/` holds the result tables reported in the paper, for checking without re-running.
 
