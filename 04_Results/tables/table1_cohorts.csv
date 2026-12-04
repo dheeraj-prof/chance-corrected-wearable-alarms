@@ -1,0 +1,12 @@
+Item,Phase 1,Phase 2
+Source study,Mishra et al. 2020,Alavi et al. 2022
+Participants (recordings),118 (120),2123
+Devices,Fitbit,Fitbit / Apple Watch and other
+Heart-rate sampling,about every 5-15 s (Fitbit),Fitbit: 5-15 s; Apple Watch: every few min
+COVID-19 positive,32,"84 (49 Fitbit, 35 Apple)"
+"  usable events (>=21 baseline days, data cover onset)",23,77
+Other illness,15,not labelled
+Comparison group,73 healthy,no reported infection
+Monitored by CuSum (>28 days),120,1219 (941 Fitbit)
+With >=28 nights (NightSignal),-,1782
+Median days of data per person,70 good days,125 monitored days
